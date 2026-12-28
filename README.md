@@ -18,7 +18,7 @@ other third-party tools or IP except where explicitly stated. Those components
 remain subject to their own licenses.
 
 Prebuilt FPGA bitstream files (fpg and dtbo) may be provided for convenience and reproducibility.
-If provided, they may contain generated, configured, or compiled forms of third-party IP
+When provided, they may contain generated, configured, or compiled forms of third-party IP
 blocks and toolflow components. The MIT License applies only to the portions
 of the design authored by me, not to any third-party IP or tool-generated
 components included in or required by the bitstreams.
