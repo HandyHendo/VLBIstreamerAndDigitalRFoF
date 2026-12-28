@@ -28,3 +28,9 @@ components included in or required by the bitstreams.
 The files in this repository have originally been designed during 2026 in my master's thesis. See the thesis pdf provided.
 These designs are further developed by me. I am open for collaboration especially with other
 radio astronomical observatories.
+
+## Master's thesis submitted 23.11.2026
+
+My master's thesis file may be downloaded from Aalto University's official docs pages:
+https://urn.fi/URN:NBN:fi:aalto-202612149721
+
