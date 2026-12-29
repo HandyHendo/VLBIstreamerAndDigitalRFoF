@@ -1,6 +1,9 @@
 # VLBIstreamerAndDigitalRFoF
 
 VLBI streamer and digital RFoF implemented on RFSoC 4x2 board by Matias Hendolin
+Streamer: direct sampling 14 bps zero-padded to 16 bps in 8192 B payload VDIF frames over 100 GbE; dual-channel == dual-polarization separated with Thread ID (VDIF).
+RFoF Rx: receive these VDIF frames, read the frame header, detect polarization from Thread ID, drive two DACs and reproduce the original analogue signal.
+Ideally this digital RFoF has only losses in the AD and DA conversions whilst the link itself is lossless.
 
 ## License
 
