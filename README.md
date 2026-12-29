@@ -34,3 +34,16 @@ radio astronomical observatories.
 My master's thesis file may be downloaded from Aalto University's official docs pages:
 https://urn.fi/URN:NBN:fi:aalto-202612149721
 
+## New triple-band receiver for Metsähovi Radio Observatory (MRO) in 2027
+
+Max Planck Institute for Radio Astronomy has designed a shared optical path triple-band receiver on K, Q and W bands. Find description at
+https://www.mpifr-bonn.mpg.de/technology/electronics/projects/vlbi3band. Many other technologies, systems and data pipelines are being
+developed and implemented at MRO. Importantly, related to my digital electronics work, a triple-band digital backend has been designed in-house for the same RFSoC as my work here
+by D.Sc. (Tech.) Kaj Wiik for single-dish operations. Total digitized bandwidth is 224 GHz. I will mostly be responsible for the VLBI part of this backend.
+
+## Work after the master's thesis
+
+I plan to continue the digital RFoF to a product version that would be used in Metsähovi Radio Observatory as a signal transmission
+method for a VLBI backend. After that, I continue with the streamer by implementing a triple-band version, a channelizer, 2-bit requantization and IQ-sampling mode.
+Possible addition may be to implement ADC interleaving since the single-dish triple-band backend uses an analog board to feed the ADCs with IQ-mixing (90-degree shift) and 180-degree
+shifter to enable 16 GHz bandwidth per ADC.
