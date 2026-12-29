@@ -10,8 +10,9 @@ Ideally this digital RFoF has only losses in the AD and DA conversions whilst th
 
 ## License
 
-The source design files, MATLAB/Simulink models, scripts, documentation, and master's thesis file
-authored by me in this repository are licensed under the MIT License. See
+The source design files, MATLAB/Simulink models, scripts, and documentation 
+authored by me in this repository are licensed under the MIT License. I keep all rights to master's thesis presentations and the
+master's thesis file (which is not in this repository but a link is provided). See
 `LICENSE` for details.
 
 This project was developed using MATLAB/Simulink, the CASPER toolflow, and
