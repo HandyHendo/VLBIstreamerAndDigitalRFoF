@@ -11,7 +11,7 @@ Ideally this digital RFoF has only losses in the AD and DA conversions whilst th
 ## License
 
 The source design files, MATLAB/Simulink models, scripts, and documentation 
-authored by me in this repository are licensed under the MIT License. I keep all rights to master's thesis presentations and the
+authored by me in this repository are licensed under the MIT License. I keep all rights to presentation files and the
 master's thesis file (which is not in this repository but a link is provided). See
 `LICENSE` for details.
 
